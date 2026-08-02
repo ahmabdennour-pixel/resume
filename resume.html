@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdennour Aharram | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.6; color: #222; background: #fafafa; }
+    header { background: #1f2937; color: #fff; position: sticky; top: 0; z-index: 10; }
+    nav { display: flex; justify-content: space-between; align-items: center; max-width: 1000px; margin: 0 auto; padding: 1rem 1.5rem; }
+    nav .logo { font-weight: bold; font-size: 1.3rem; }
+    nav ul { list-style: none; display: flex; gap: 1.5rem; }
+    nav a { color: #fff; text-decoration: none; }
+    nav a:hover { color: #60a5fa; }
+    html { scroll-behavior: smooth; }
+    section { max-width: 1000px; margin: 0 auto; padding: 3rem 1.5rem; scroll-margin-top: 80px; }
+    h2, h3 { scroll-margin-top: 80px; }
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    h2 { font-size: 1.6rem; margin-bottom: 1rem; border-bottom: 3px solid #60a5fa; display: inline-block; padding-bottom: 0.25rem; }
+    #home { background: #1f2937; color: #fff; text-align: center; padding: 4rem 1.5rem; }
+    #home p { color: #cbd5e1; }
+    .skills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+    .skills li { background: #e0e7ff; color: #1f2937; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.9rem; }
+    figure { margin: 1.5rem 0; }
+    video, audio { width: 100%; max-width: 500px; display: block; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+    th, td { text-align: left; padding: 0.6rem; border-bottom: 1px solid #ddd; }
+    th { background: #f1f5f9; }
+    article.project-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1.2rem; margin-bottom: 1rem; }
+    article.project-card ul { margin: 0.6rem 0 0 1.2rem; }
+    form { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1.5rem; width: 100%; }
+    form label { display: block; margin-top: 1rem; font-weight: 600; }
+    form input, form textarea { width: 100%; padding: 0.5rem; margin-top: 0.3rem; border: 1px solid #ccc; border-radius: 4px; }
+    form button { margin-top: 1.2rem; padding: 0.6rem 1.4rem; background: #1f2937; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+    form button:hover { background: #374151; }
+    footer { background: #1f2937; color: #cbd5e1; text-align: center; padding: 1.5rem; }
+    footer a { color: #60a5fa; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">Abdennour</div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#work-heading">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+<hr/>
+  <main>
+    <section id="home">
+      <h1>Abdennour Aharram</h1>
+      <p>Full-Stack Developer</p>
+    </section>
+
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p>I'm a full-stack developer at SVBDEV based in Casablanca, holding a Specialized Technician diploma in Software Development from ISMO (Institut spécialisé dans les métiers de l'offshoring), Tetouan</p>
+
+      <figure>
+        <video controls poster="">
+          <source src="media/intro.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>A short intro video.</figcaption>
+      </figure>
+
+      <h3>Skills</h3>
+      <ul class="skills">
+        <li>C</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>JS</li>
+        <li>TS</li>
+        <li>React</li>
+        <li>Bootstrap</li>
+        <li>CSS / SASS</li>
+        <li>HTML</li>
+        <li>Tailwind</li>
+        <li>Shadcn</li>
+        <li>Laravel</li>
+        <li>.NET</li>
+        <li>SQL</li>
+        <li>MySQL</li>
+      </ul>
+
+      <h3>Languages</h3>
+      <ul class="skills">
+        <li>Arabic (fluent)</li>
+        <li>English (advanced)</li>
+        <li>French (intermediate)</li>
+      </ul>
+    </section>
+
+    <section id="resume" aria-labelledby="resume-heading">
+      <h2 id="resume-heading">Resume</h2>
+      <p><a href="resume.pdf">Download full resume (PDF)</a></p>
+<br>
+      <h2 id="work-heading">Work</h2>
+
+      <table>
+        <caption><u>Work Experience</u></caption>
+        <thead>
+          <tr>
+            <th scope="col">Period</th>
+            <th scope="col">Role</th>
+            <th scope="col">Company</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>February 2026 &ndash; Present</td>
+            <td>.NET Developer</td>
+            <td>SVBDEV</td>
+          </tr>
+          <tr>
+            <td>October &ndash; December 2024</td>
+            <td>Developer (Magento Internship)</td>
+            <td>YafaTechnologies</td>
+          </tr>
+          <tr>
+            <td>March &ndash; September 2023</td>
+            <td>Mailer Agent</td>
+            <td>Sparkinbox</td>
+          </tr>
+          <tr>
+            <td>October 2022 &ndash; January 2023</td>
+            <td>Mailer Agent</td>
+            <td>Voltwo</td>
+          </tr>
+          <tr>
+            <td>April &ndash; June 2022</td>
+            <td>Mailer Agent</td>
+            <td>YafaTechnologies</td>
+          </tr>
+        </tbody>
+      </table>
+<br>
+      <h2 id="project-heading">Project</h2>
+
+      <article class="project-card">
+        <h3>School Management Application (.NET)</h3>
+        <p>December 2025 &mdash; School management application built with .NET.</p>
+      </article>
+
+      <article class="project-card">
+        <h3>Social Network (Laravel)</h3>
+        <p>September 2024 &mdash; Social network application built with Laravel.</p>
+      </article>
+
+      <article class="project-card">
+        <h3>Weather Application (React)</h3>
+        <p>August 2024 &mdash; Weather app built with React.</p>
+        <ul>
+          <li>Used the <strong>Geoapify</strong> API for a searchable, autocomplete city field.</li>
+          <li>Used the <strong>OpenWeather</strong> API to retrieve weather conditions from city coordinates.</li>
+          <li>Deployed at <a href="https://abdennour-ahm.github.io/weatherApp/" target="_blank" rel="noopener">abdennour-ahm.github.io/weatherApp</a></li>
+        </ul>
+      </article>
+
+      <h3>Featured client feedback (audio)</h3>
+      <figure>
+        <audio controls>
+          <source src="media/testimonial.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <figcaption>Audio feedback</figcaption>
+      </figure>
+
+      <table>
+        <caption><u>Education</u></caption>
+        <thead>
+          <tr>
+            <th scope="col">Year</th>
+            <th scope="col">Diploma</th>
+            <th scope="col">School</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2019 &ndash; 2021</td>
+            <td>Specialized Technician in IT Development</td>
+            <td>ISMO, Tetouan</td>
+          </tr>
+          <tr>
+            <td>2017</td>
+            <td>Baccalaur&eacute;at in Physical Sciences</td>
+            <td>HighSchool Kacim Zhiri, Tetouan</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <ul class="skills" style="margin-bottom: 1.5rem;">
+        <li>&#128222; 07 08 07 59 71</li>
+        <li>&#9993; ahmabdennour@gmail.com</li>
+        <li>&#128205; Casablanca</li>
+        <li>&#128187; github.com/ahmabdennour-pixel</li>
+      </ul>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Abdennour Aharram. All rights reserved.</p>
+    <p><a href="mailto:ahmabdennour@gmail.com">ahmabdennour@gmail.com</a> | <a href="https://github.com/ahmabdennour-pixel" target="_blank" rel="noopener">github.com/ahmabdennour-pixel</a></p>
+  </footer>
+
+</body>
+</html>
